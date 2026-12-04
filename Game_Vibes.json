@@ -64,6 +64,33 @@
             "countersStartingValues": [
                 0
             ],
+            "draggableTokens": [
+                {
+                    "id": "RedPudge",
+                    "name": "Red Pudge",
+                    "image": "https://sirvibesalot.github.io/TCG-Arena-Vibes/assets/tokens/RedPudge.webp"
+                },
+                {
+                    "id": "BluePudge",
+                    "name": "Blue Pudge",
+                    "image": "https://sirvibesalot.github.io/TCG-Arena-Vibes/assets/tokens/BluePudge.webp"
+                },
+                {
+                    "id": "GreenPudge",
+                    "name": "Green Pudge",
+                    "image": "https://sirvibesalot.github.io/TCG-Arena-Vibes/assets/tokens/GreenPudge.webp"
+                },
+                {
+                    "id": "YellowPudge",
+                    "name": "Yellow Pudge",
+                    "image": "https://sirvibesalot.github.io/TCG-Arena-Vibes/assets/tokens/YellowPudge.webp"
+                },
+                {
+                    "id": "PurplePudge",
+                    "name": "Purple Pudge",
+                    "image": "https://sirvibesalot.github.io/TCG-Arena-Vibes/assets/tokens/PurplePudge.webp"
+                }
+            ],
             "hideFacedDownCards": true,
             "sections": {
                 "customSections": [
