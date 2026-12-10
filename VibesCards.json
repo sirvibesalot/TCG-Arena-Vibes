@@ -13998,6 +13998,34 @@
       "TFT": true
     }
   },
+  "TFT-010": {
+    "id": "TFT-010",
+    "face": {
+      "front": {
+        "name": "Proud Penguin",
+        "type": "Character",
+        "cost": "4",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/ProudPenguin.webp"
+        }
+      }
+    },
+    "name": "Proud Penguin",
+    "type": "Character",
+    "cost": "4",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "2",
+    "subtype": "Penguin",
+    "color": "Red",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    },
+    "tokens": [
+      "ETH-202"
+    ]
+  },
   "TFT-011": {
     "id": "TFT-011",
     "face": {
@@ -14066,6 +14094,31 @@
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "7",
+    "subtype": "Penguin",
+    "color": "Red",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-014": {
+    "id": "TFT-014",
+    "face": {
+      "front": {
+        "name": "Penguin Who Wins",
+        "type": "Character",
+        "cost": "5",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/PenguinWhoWins.webp"
+        }
+      }
+    },
+    "name": "Penguin Who Wins",
+    "type": "Character",
+    "cost": "5",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "2",
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
@@ -14165,6 +14218,31 @@
     "cost": "6",
     "set": "Table for Two",
     "rarity": "Rare",
+    "vibe": "4",
+    "subtype": "Penguin",
+    "color": "Red",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-019": {
+    "id": "TFT-019",
+    "face": {
+      "front": {
+        "name": "Oberon, Nature's Child",
+        "type": "Character",
+        "cost": "8",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/OberonNaturesChild.webp"
+        }
+      }
+    },
+    "name": "Oberon, Nature's Child",
+    "type": "Character",
+    "cost": "8",
+    "set": "Table for Two",
+    "rarity": "Epic",
     "vibe": "4",
     "subtype": "Penguin",
     "color": "Red",
@@ -14313,6 +14391,31 @@
     "name": "Cheeky Prank",
     "type": "Action",
     "cost": "RR",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Red",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-028": {
+    "id": "TFT-028",
+    "face": {
+      "front": {
+        "name": "Alter Ego",
+        "type": "Action",
+        "cost": "RRR",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/AlterEgo.webp"
+        }
+      }
+    },
+    "name": "Alter Ego",
+    "type": "Action",
+    "cost": "RRR",
     "set": "Table for Two",
     "rarity": "Uncommon",
     "vibe": "EMPTY",
@@ -14598,6 +14701,31 @@
       "TFT": true
     }
   },
+  "TFT-040": {
+    "id": "TFT-040",
+    "face": {
+      "front": {
+        "name": "Penguin Who Waters the Sky",
+        "type": "Character",
+        "cost": "4",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/PenguinWhoWatersTheSky.webp"
+        }
+      }
+    },
+    "name": "Penguin Who Waters the Sky",
+    "type": "Character",
+    "cost": "4",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "2",
+    "subtype": "Penguin",
+    "color": "Yellow",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-041": {
     "id": "TFT-041",
     "face": {
@@ -14741,6 +14869,31 @@
     "set": "Table for Two",
     "rarity": "Rare",
     "vibe": "EMPTY",
+    "subtype": "Penguin",
+    "color": "Yellow",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-048": {
+    "id": "TFT-048",
+    "face": {
+      "front": {
+        "name": "Old Peng of the Desert",
+        "type": "Character",
+        "cost": "11",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/OldPengOfTheDesert.webp"
+        }
+      }
+    },
+    "name": "Old Peng of the Desert",
+    "type": "Character",
+    "cost": "11",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "11",
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
@@ -15379,6 +15532,31 @@
       "TFT": true
     }
   },
+  "TFT-075": {
+    "id": "TFT-075",
+    "face": {
+      "front": {
+        "name": "Penganicus",
+        "type": "Character",
+        "cost": "5",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/Penganicus.webp"
+        }
+      }
+    },
+    "name": "Penganicus",
+    "type": "Character",
+    "cost": "5",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "0",
+    "subtype": "Penguin",
+    "color": "Green",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-076": {
     "id": "TFT-076",
     "face": {
@@ -15397,6 +15575,31 @@
     "set": "Table for Two",
     "rarity": "Rare",
     "vibe": "4",
+    "subtype": "Penguin",
+    "color": "Green",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-077": {
+    "id": "TFT-077",
+    "face": {
+      "front": {
+        "name": "Page-Turning Penguin",
+        "type": "Character",
+        "cost": "7",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/PageTurningPenguin.webp"
+        }
+      }
+    },
+    "name": "Page-Turning Penguin",
+    "type": "Character",
+    "cost": "7",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "2",
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
@@ -15863,6 +16066,31 @@
       "TFT": true
     }
   },
+  "TFT-098": {
+    "id": "TFT-098",
+    "face": {
+      "front": {
+        "name": "Discovering Penguin",
+        "type": "Character",
+        "cost": "4",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/DiscoveringPenguin.webp"
+        }
+      }
+    },
+    "name": "Discovering Penguin",
+    "type": "Character",
+    "cost": "4",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "7",
+    "subtype": "Penguin",
+    "color": "Blue",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-099": {
     "id": "TFT-099",
     "face": {
@@ -15963,6 +16191,56 @@
       "TFT": true
     }
   },
+  "TFT-103": {
+    "id": "TFT-103",
+    "face": {
+      "front": {
+        "name": "Mindstorm Mega Penguin",
+        "type": "Character",
+        "cost": "9",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MindstormMegaPenguin.webp"
+        }
+      }
+    },
+    "name": "Mindstorm Mega Penguin",
+    "type": "Character",
+    "cost": "9",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "9",
+    "subtype": "Mega Penguin",
+    "color": "Blue",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-104": {
+    "id": "TFT-104",
+    "face": {
+      "front": {
+        "name": "Festive Penguin",
+        "type": "Character",
+        "cost": "10",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/FestivePenguin.webp"
+        }
+      }
+    },
+    "name": "Festive Penguin",
+    "type": "Character",
+    "cost": "10",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "6",
+    "subtype": "Penguin",
+    "color": "Blue",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-105": {
     "id": "TFT-105",
     "face": {
@@ -15982,6 +16260,31 @@
     "rarity": "Rare",
     "vibe": "EMPTY",
     "subtype": "Saucy",
+    "color": "Blue",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-106": {
+    "id": "TFT-106",
+    "face": {
+      "front": {
+        "name": "Be Sly and Sneaky",
+        "type": "Action",
+        "cost": "BB",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BeSlyAndSneaky.webp"
+        }
+      }
+    },
+    "name": "Be Sly and Sneaky",
+    "type": "Action",
+    "cost": "BB",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "EMPTY",
+    "subtype": "",
     "color": "Blue",
     "_legal": {
       "COR": false,
@@ -16138,6 +16441,56 @@
       "TFT": true
     }
   },
+  "TFT-116": {
+    "id": "TFT-116",
+    "face": {
+      "front": {
+        "name": "Wur?",
+        "type": null,
+        "cost": "EMPTY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/Wur.webp"
+        }
+      }
+    },
+    "name": "Wur?",
+    "type": null,
+    "cost": "EMPTY",
+    "set": "Table for Two",
+    "rarity": null,
+    "vibe": "EMPTY",
+    "subtype": "???",
+    "color": "Blue",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-117": {
+    "id": "TFT-117",
+    "face": {
+      "front": {
+        "name": "Spooky Penguin",
+        "type": "Character",
+        "cost": "1",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/SpookyPenguin.webp"
+        }
+      }
+    },
+    "name": "Spooky Penguin",
+    "type": "Character",
+    "cost": "1",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "1",
+    "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-118": {
     "id": "TFT-118",
     "face": {
@@ -16257,6 +16610,31 @@
     "rarity": "Rare",
     "vibe": "4",
     "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-123": {
+    "id": "TFT-123",
+    "face": {
+      "front": {
+        "name": "Neeble",
+        "type": "Character",
+        "cost": "3",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/Neeble.webp"
+        }
+      }
+    },
+    "name": "Neeble",
+    "type": "Character",
+    "cost": "3",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "Neeble Penguin",
     "color": "Purple",
     "_legal": {
       "COR": false,
@@ -16416,6 +16794,31 @@
       "TFT": true
     }
   },
+  "TFT-130": {
+    "id": "TFT-130",
+    "face": {
+      "front": {
+        "name": "Rocker Penguin",
+        "type": "Character",
+        "cost": "6",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/RockerPenguin.webp"
+        }
+      }
+    },
+    "name": "Rocker Penguin",
+    "type": "Character",
+    "cost": "6",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "2",
+    "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-131": {
     "id": "TFT-131",
     "face": {
@@ -16460,6 +16863,81 @@
     "rarity": "Rare",
     "vibe": "4",
     "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-133": {
+    "id": "TFT-133",
+    "face": {
+      "front": {
+        "name": "The Unknown Penguin",
+        "type": "Character",
+        "cost": "7",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/TheUnknownPenguin.webp"
+        }
+      }
+    },
+    "name": "The Unknown Penguin",
+    "type": "Character",
+    "cost": "7",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "4",
+    "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-134": {
+    "id": "TFT-134",
+    "face": {
+      "front": {
+        "name": "Mazewalker Mega Penguin",
+        "type": "Character",
+        "cost": "PPPPPPPPP",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MazewalkerMegaPenguin.webp"
+        }
+      }
+    },
+    "name": "Mazewalker Mega Penguin",
+    "type": "Character",
+    "cost": "PPPPPPPPP",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "9",
+    "subtype": "Mega Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-136": {
+    "id": "TFT-136",
+    "face": {
+      "front": {
+        "name": "Oh No!",
+        "type": "Action",
+        "cost": "0",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/OhNo.webp"
+        }
+      }
+    },
+    "name": "Oh No!",
+    "type": "Action",
+    "cost": "0",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "EMPTY",
+    "subtype": "Saucy",
     "color": "Purple",
     "_legal": {
       "COR": false,
@@ -16566,6 +17044,31 @@
       "TFT": true
     }
   },
+  "TFT-141": {
+    "id": "TFT-141",
+    "face": {
+      "front": {
+        "name": "See the Stars",
+        "type": "Action",
+        "cost": "PP",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/SeeTheStars.webp"
+        }
+      }
+    },
+    "name": "See the Stars",
+    "type": "Action",
+    "cost": "PP",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-142": {
     "id": "TFT-142",
     "face": {
@@ -16591,6 +17094,31 @@
       "TFT": true
     }
   },
+  "TFT-143": {
+    "id": "TFT-143",
+    "face": {
+      "front": {
+        "name": "Truth in Reflection",
+        "type": "Action",
+        "cost": "PPP",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/TruthInReflection.webp"
+        }
+      }
+    },
+    "name": "Truth in Reflection",
+    "type": "Action",
+    "cost": "PPP",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-144": {
     "id": "TFT-144",
     "face": {
@@ -16606,6 +17134,31 @@
     "name": "Drift Ahead",
     "type": "Action",
     "cost": "PPPP",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Purple",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-145": {
+    "id": "TFT-145",
+    "face": {
+      "front": {
+        "name": "Dance",
+        "type": "Action",
+        "cost": "PPPPP",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/Dance.webp"
+        }
+      }
+    },
+    "name": "Dance",
+    "type": "Action",
+    "cost": "PPPPP",
     "set": "Table for Two",
     "rarity": "Uncommon",
     "vibe": "EMPTY",
@@ -16816,6 +17369,31 @@
       "TFT": true
     }
   },
+  "TFT-158": {
+    "id": "TFT-158",
+    "face": {
+      "front": {
+        "name": "Bendy Rod",
+        "type": "Rod",
+        "cost": "EMPTY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BendyRod.webp"
+        }
+      }
+    },
+    "name": "Bendy Rod",
+    "type": "Rod",
+    "cost": "EMPTY",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Rod",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
   "TFT-160": {
     "id": "TFT-160",
     "face": {
@@ -16854,6 +17432,31 @@
       }
     },
     "name": "Evolving Rod",
+    "type": "Rod",
+    "cost": "EMPTY",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Rod",
+    "_legal": {
+      "COR": false,
+      "TFT": true
+    }
+  },
+  "TFT-162": {
+    "id": "TFT-162",
+    "face": {
+      "front": {
+        "name": "Jelly Rod",
+        "type": "Rod",
+        "cost": "EMPTY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/JellyRod.webp"
+        }
+      }
+    },
+    "name": "Jelly Rod",
     "type": "Rod",
     "cost": "EMPTY",
     "set": "Table for Two",
