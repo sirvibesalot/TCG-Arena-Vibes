@@ -15032,7 +15032,7 @@
       "front": {
         "name": "Up a Tree",
         "type": "Action",
-        "cost": "3",
+        "cost": "YYY",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/UpATree.webp"
         }
@@ -15040,7 +15040,7 @@
     },
     "name": "Up a Tree",
     "type": "Action",
-    "cost": "3",
+    "cost": "YYY",
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "EMPTY",
@@ -15082,7 +15082,7 @@
       "front": {
         "name": "Glow Together",
         "type": "Action",
-        "cost": "4",
+        "cost": "YYYY",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/GlowTogether.webp"
         }
@@ -15090,7 +15090,7 @@
     },
     "name": "Glow Together",
     "type": "Action",
-    "cost": "4",
+    "cost": "YYYY",
     "set": "Table for Two",
     "rarity": "Rare",
     "vibe": "EMPTY",
@@ -15663,7 +15663,7 @@
       "front": {
         "name": "Pull the Strings",
         "type": "Action",
-        "cost": "2",
+        "cost": "GG",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/PullTheStrings.webp"
         }
@@ -15671,7 +15671,7 @@
     },
     "name": "Pull the Strings",
     "type": "Action",
-    "cost": "2",
+    "cost": "GG",
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "EMPTY",
@@ -15691,7 +15691,7 @@
       "front": {
         "name": "Chase Card",
         "type": "Action",
-        "cost": "2",
+        "cost": "GG",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/ChaseCard.webp"
         }
@@ -15699,7 +15699,7 @@
     },
     "name": "Chase Card",
     "type": "Action",
-    "cost": "2",
+    "cost": "GG",
     "set": "Table for Two",
     "rarity": "Rare",
     "vibe": "EMPTY",
@@ -16950,7 +16950,7 @@
       "front": {
         "name": "Clean Sweep",
         "type": "Action",
-        "cost": "2",
+        "cost": "PP",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/CleanSweep.webp"
         }
@@ -16958,7 +16958,7 @@
     },
     "name": "Clean Sweep",
     "type": "Action",
-    "cost": "2",
+    "cost": "PP",
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "EMPTY",
