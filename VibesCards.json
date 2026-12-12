@@ -273,8 +273,8 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
-      "TFT": false
+      "COR": true,
+      "TFT": true
     }
   },
   "ETH-012": {
@@ -298,8 +298,8 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
-      "TFT": false
+      "COR": true,
+      "TFT": true
     }
   },
   "ETH-013": {
@@ -13794,7 +13794,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13814,12 +13814,12 @@
     "type": "Character",
     "cost": "1",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Common",
     "vibe": "3",
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13844,7 +13844,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13869,7 +13869,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13894,7 +13894,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13919,7 +13919,7 @@
     "subtype": "Silly Swordsman Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13944,7 +13944,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13969,7 +13969,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -13994,7 +13994,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14019,7 +14019,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -14047,7 +14047,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14072,7 +14072,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14097,7 +14097,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14122,7 +14122,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14147,7 +14147,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14172,7 +14172,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14197,7 +14197,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14222,7 +14222,7 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14247,7 +14247,32 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-020": {
+    "id": "TFT-020",
+    "face": {
+      "front": {
+        "name": "Melodic Mega Penguin",
+        "type": "Character",
+        "cost": "9",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MelodicMegaPenguin.webp"
+        }
+      }
+    },
+    "name": "Melodic Mega Penguin",
+    "type": "Character",
+    "cost": "9",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "9",
+    "subtype": "Silly Mega Penguin",
+    "color": "Red",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -14272,7 +14297,7 @@
     "subtype": "Saucy",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14297,7 +14322,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14322,7 +14347,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14347,7 +14372,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14372,7 +14397,7 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14397,7 +14422,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14422,7 +14447,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14447,7 +14472,7 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14472,7 +14497,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14497,7 +14522,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14522,7 +14547,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14547,7 +14572,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14572,7 +14597,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14597,7 +14622,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14622,7 +14647,7 @@
     "subtype": "Swordsman Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14647,7 +14672,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14672,7 +14697,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14697,7 +14722,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14722,7 +14747,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14747,7 +14772,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14772,7 +14797,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14792,12 +14817,12 @@
     "type": "Character",
     "cost": "4",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Rare",
     "vibe": "EMPTY",
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14822,7 +14847,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14847,7 +14872,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14872,7 +14897,32 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-047": {
+    "id": "TFT-047",
+    "face": {
+      "front": {
+        "name": "Mythical Mega Penguin",
+        "type": "Character",
+        "cost": "9",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MythicalMegaPenguin.webp"
+        }
+      }
+    },
+    "name": "Mythical Mega Penguin",
+    "type": "Character",
+    "cost": "9",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "9",
+    "subtype": "Mega Penguin",
+    "color": "Yellow",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -14897,7 +14947,7 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14922,7 +14972,7 @@
     "subtype": "Saucy",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14947,7 +14997,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14972,7 +15022,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -14997,7 +15047,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15022,7 +15072,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15047,7 +15097,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15072,7 +15122,32 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-056": {
+    "id": "TFT-056",
+    "face": {
+      "front": {
+        "name": "Tumble",
+        "type": "Action",
+        "cost": "YYYY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/Tumble.webp"
+        }
+      }
+    },
+    "name": "Tumble",
+    "type": "Action",
+    "cost": "YYYY",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Yellow",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -15097,7 +15172,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15122,7 +15197,7 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15147,7 +15222,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -15175,7 +15250,7 @@
     "subtype": "Speedy Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15200,7 +15275,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15225,7 +15300,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15250,7 +15325,7 @@
     "subtype": "Speedy Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15275,7 +15350,7 @@
     "subtype": "Swordsman Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -15303,7 +15378,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15328,7 +15403,7 @@
     "subtype": "Speedy Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15353,7 +15428,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15378,7 +15453,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15403,7 +15478,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15428,7 +15503,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15453,7 +15528,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15478,7 +15553,7 @@
     "subtype": "Silly Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15503,7 +15578,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15528,7 +15603,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15553,7 +15628,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15578,7 +15653,7 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15603,9 +15678,37 @@
     "subtype": "Penguin",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
+  },
+  "TFT-078": {
+    "id": "TFT-078",
+    "face": {
+      "front": {
+        "name": "Mossborn Mega Penguin",
+        "type": "Character",
+        "cost": "9",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MossbornMegaPenguin.webp"
+        }
+      }
+    },
+    "name": "Mossborn Mega Penguin",
+    "type": "Character",
+    "cost": "9",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "1",
+    "subtype": "Mega Penguin",
+    "color": "Green",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    },
+    "tokens": [
+      "ETH-202"
+    ]
   },
   "TFT-079": {
     "id": "TFT-079",
@@ -15628,7 +15731,7 @@
     "subtype": "Saucy",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15653,7 +15756,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15678,7 +15781,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -15706,7 +15809,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15731,7 +15834,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15756,7 +15859,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15781,7 +15884,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15806,7 +15909,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15831,7 +15934,7 @@
     "subtype": "",
     "color": "Green",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -15859,7 +15962,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15884,7 +15987,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -15912,7 +16015,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15937,7 +16040,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15962,7 +16065,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -15987,7 +16090,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16012,7 +16115,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16032,12 +16135,12 @@
     "type": "Character",
     "cost": "3",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Common",
     "vibe": "4",
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16062,7 +16165,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16087,7 +16190,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16112,7 +16215,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16137,7 +16240,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16162,7 +16265,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16187,7 +16290,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16212,7 +16315,7 @@
     "subtype": "Mega Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16237,7 +16340,7 @@
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16262,7 +16365,7 @@
     "subtype": "Saucy",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16287,7 +16390,7 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16312,7 +16415,7 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16337,7 +16440,7 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16362,7 +16465,32 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-110": {
+    "id": "TFT-110",
+    "face": {
+      "front": {
+        "name": "Stop Motion",
+        "type": "Action",
+        "cost": "BBB",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/StopMotion.webp"
+        }
+      }
+    },
+    "name": "Stop Motion",
+    "type": "Action",
+    "cost": "BBB",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Blue",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -16387,7 +16515,32 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-112": {
+    "id": "TFT-112",
+    "face": {
+      "front": {
+        "name": "Blow Away",
+        "type": "Action",
+        "cost": "BBB",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BlowAway.webp"
+        }
+      }
+    },
+    "name": "Blow Away",
+    "type": "Action",
+    "cost": "BBB",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Blue",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -16412,7 +16565,7 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16437,7 +16590,32 @@
     "subtype": "",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-115": {
+    "id": "TFT-115",
+    "face": {
+      "front": {
+        "name": "Straight Outta the Berg",
+        "type": "Action",
+        "cost": "BBBBBB",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/StraightOuttaTheBerg.webp"
+        }
+      }
+    },
+    "name": "Straight Outta the Berg",
+    "type": "Action",
+    "cost": "BBBBBB",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Blue",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -16457,12 +16635,12 @@
     "type": null,
     "cost": "EMPTY",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Rare",
     "vibe": "EMPTY",
     "subtype": "???",
     "color": "Blue",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16487,7 +16665,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16512,7 +16690,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16532,12 +16710,12 @@
     "type": "Character",
     "cost": "2",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Common",
     "vibe": "2",
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16562,7 +16740,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16587,7 +16765,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16612,7 +16790,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16637,7 +16815,7 @@
     "subtype": "Neeble Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16662,7 +16840,7 @@
     "subtype": "Swordsman Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16687,7 +16865,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16712,7 +16890,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     },
     "tokens": [
@@ -16740,7 +16918,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16765,7 +16943,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16790,7 +16968,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16815,7 +16993,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16840,7 +17018,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16865,7 +17043,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16890,7 +17068,7 @@
     "subtype": "Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16915,7 +17093,7 @@
     "subtype": "Mega Penguin",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16940,7 +17118,7 @@
     "subtype": "Saucy",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16965,7 +17143,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -16990,7 +17168,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17015,7 +17193,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17040,7 +17218,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17065,7 +17243,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17090,7 +17268,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17115,7 +17293,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17140,7 +17318,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17165,7 +17343,7 @@
     "subtype": "",
     "color": "Purple",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17190,7 +17368,7 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17215,7 +17393,7 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17240,9 +17418,37 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
+  },
+  "TFT-149": {
+    "id": "TFT-149",
+    "face": {
+      "front": {
+        "name": "Sandy Shades",
+        "type": "Fit",
+        "cost": "5",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/SandyShades.webp"
+        }
+      }
+    },
+    "name": "Sandy Shades",
+    "type": "Fit",
+    "cost": "5",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Colorless",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    },
+    "tokens": [
+      "ETH-202"
+    ]
   },
   "TFT-150": {
     "id": "TFT-150",
@@ -17265,7 +17471,7 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17290,7 +17496,32 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-152": {
+    "id": "TFT-152",
+    "face": {
+      "front": {
+        "name": "Medieval Lute",
+        "type": "Relic",
+        "cost": "4",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/MedievalLute.webp"
+        }
+      }
+    },
+    "name": "Medieval Lute",
+    "type": "Relic",
+    "cost": "4",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Colorless",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -17315,7 +17546,32 @@
     "subtype": "",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-154": {
+    "id": "TFT-154",
+    "face": {
+      "front": {
+        "name": "Prehistoric Fossil",
+        "type": "Relic",
+        "cost": "4",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/PrehistoricFossil.webp"
+        }
+      }
+    },
+    "name": "Prehistoric Fossil",
+    "type": "Relic",
+    "cost": "4",
+    "set": "Table for Two",
+    "rarity": "Rare",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Colorless",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -17340,7 +17596,7 @@
     "subtype": "Silly",
     "color": "Colorless",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17365,7 +17621,7 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17390,7 +17646,32 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-159": {
+    "id": "TFT-159",
+    "face": {
+      "front": {
+        "name": "Bubble Rod",
+        "type": "Rod",
+        "cost": "EMPTY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BubbleRod.webp"
+        }
+      }
+    },
+    "name": "Bubble Rod",
+    "type": "Rod",
+    "cost": "EMPTY",
+    "set": "Table for Two",
+    "rarity": "Uncommon",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Rod",
+    "_legal": {
+      "COR": true,
       "TFT": true
     }
   },
@@ -17415,7 +17696,7 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17440,7 +17721,7 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17465,7 +17746,7 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   },
@@ -17490,7 +17771,7 @@
     "subtype": "",
     "color": "Rod",
     "_legal": {
-      "COR": false,
+      "COR": true,
       "TFT": true
     }
   }
