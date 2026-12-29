@@ -273,8 +273,8 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": true,
-      "TFT": true
+      "COR": false,
+      "TFT": false
     }
   },
   "ETH-012": {
@@ -298,8 +298,8 @@
     "subtype": "Penguin",
     "color": "Red",
     "_legal": {
-      "COR": true,
-      "TFT": true
+      "COR": false,
+      "TFT": false
     }
   },
   "ETH-013": {
@@ -1148,8 +1148,8 @@
     "subtype": "Penguin",
     "color": "Yellow",
     "_legal": {
-      "COR": false,
-      "TFT": false
+      "COR": true,
+      "TFT": true
     }
   },
   "ETH-047": {
@@ -1498,8 +1498,8 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": true,
-      "TFT": true
+      "COR": false,
+      "TFT": false
     }
   },
   "ETH-061": {
@@ -1698,8 +1698,8 @@
     "subtype": "",
     "color": "Yellow",
     "_legal": {
-      "COR": true,
-      "TFT": true
+      "COR": false,
+      "TFT": false
     }
   },
   "ETH-069": {
@@ -5434,8 +5434,8 @@
     "subtype": "",
     "color": "Red",
     "_legal": {
-      "COR": false,
-      "TFT": false
+      "COR": true,
+      "TFT": true
     }
   },
   "LOTL-016": {
@@ -8276,8 +8276,8 @@
     "subtype": "",
     "color": "Purple Red",
     "_legal": {
-      "COR": true,
-      "TFT": true
+      "COR": false,
+      "TFT": false
     }
   },
   "LOTL-128": {
@@ -14301,6 +14301,31 @@
       "TFT": true
     }
   },
+  "TFT-022": {
+    "id": "TFT-022",
+    "face": {
+      "front": {
+        "name": "Have an Encore TFT",
+        "type": "Action",
+        "cost": "R",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/HaveAnEncoreTFT.webp"
+        }
+      }
+    },
+    "name": "Have an Encore TFT",
+    "type": "Action",
+    "cost": "R",
+    "set": "Table for Two",
+    "rarity": null,
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Red",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    }
+  },
   "TFT-023": {
     "id": "TFT-023",
     "face": {
@@ -16144,6 +16169,31 @@
       "TFT": true
     }
   },
+  "TFT-096": {
+    "id": "TFT-096",
+    "face": {
+      "front": {
+        "name": "Bashful Swordsman Penguin TFT",
+        "type": "Character",
+        "cost": "3",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BashfulSwordsmanPenguinTFT.webp"
+        }
+      }
+    },
+    "name": "Bashful Swordsman Penguin TFT",
+    "type": "Character",
+    "cost": "3",
+    "set": "Table for Two",
+    "rarity": "Epic",
+    "vibe": "12",
+    "subtype": "Swordsman Penguin",
+    "color": "Blue",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    }
+  },
   "TFT-097": {
     "id": "TFT-097",
     "face": {
@@ -17097,6 +17147,31 @@
       "TFT": true
     }
   },
+  "TFT-135": {
+    "id": "TFT-135",
+    "face": {
+      "front": {
+        "name": "Penguin Who Carries the Berg TFT",
+        "type": "Character",
+        "cost": "2",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/PenguinWhoCarriesTheBergTFT.webp"
+        }
+      }
+    },
+    "name": "Penguin Who Carries the Berg TFT",
+    "type": "Character",
+    "cost": "2",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "2",
+    "subtype": "Penguin",
+    "color": "Purple",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    }
+  },
   "TFT-136": {
     "id": "TFT-136",
     "face": {
@@ -17595,6 +17670,31 @@
     "vibe": "EMPTY",
     "subtype": "Silly",
     "color": "Colorless",
+    "_legal": {
+      "COR": true,
+      "TFT": true
+    }
+  },
+  "TFT-156": {
+    "id": "TFT-156",
+    "face": {
+      "front": {
+        "name": "Bounce House Rod TFT",
+        "type": "Rod",
+        "cost": "EMPTY",
+        "image": {
+          "imageURL": "https://www.vibesdecks.com/cards/TfT/BounceHouseRodTFT.webp"
+        }
+      }
+    },
+    "name": "Bounce House Rod TFT",
+    "type": "Rod",
+    "cost": "EMPTY",
+    "set": "Table for Two",
+    "rarity": "Common",
+    "vibe": "EMPTY",
+    "subtype": "",
+    "color": "Rod",
     "_legal": {
       "COR": true,
       "TFT": true
