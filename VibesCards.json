@@ -14317,7 +14317,7 @@
     "type": "Action",
     "cost": "R",
     "set": "Table for Two",
-    "rarity": null,
+    "rarity": "Common",
     "vibe": "EMPTY",
     "subtype": "",
     "color": "Red",
@@ -14420,7 +14420,7 @@
     "rarity": "Common",
     "vibe": "EMPTY",
     "subtype": "",
-    "color": "Colorless",
+    "color": "Red",
     "_legal": {
       "COR": true,
       "TFT": true
@@ -14869,7 +14869,7 @@
     "set": "Table for Two",
     "rarity": "Rare",
     "vibe": "1",
-    "subtype": "Penguin",
+    "subtype": "Silly Penguin",
     "color": "Yellow",
     "_legal": {
       "COR": true,
@@ -15972,7 +15972,7 @@
       "front": {
         "name": "Penga Lisa",
         "type": "Character",
-        "cost": "B",
+        "cost": "1",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/PengaLisa.webp"
         }
@@ -15980,7 +15980,7 @@
     },
     "name": "Penga Lisa",
     "type": "Character",
-    "cost": "B",
+    "cost": "1",
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "1",
@@ -16186,7 +16186,7 @@
     "cost": "3",
     "set": "Table for Two",
     "rarity": "Epic",
-    "vibe": "12",
+    "vibe": "14",
     "subtype": "Swordsman Penguin",
     "color": "Blue",
     "_legal": {
@@ -16286,7 +16286,7 @@
     "cost": "5",
     "set": "Table for Two",
     "rarity": "Uncommon",
-    "vibe": "2",
+    "vibe": "4",
     "subtype": "Penguin",
     "color": "Blue",
     "_legal": {
@@ -16925,7 +16925,7 @@
       "front": {
         "name": "Devastated Penguin",
         "type": "Character",
-        "cost": "PPPP",
+        "cost": "4",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/DevastatedPenguin.webp"
         }
@@ -16933,7 +16933,7 @@
     },
     "name": "Devastated Penguin",
     "type": "Character",
-    "cost": "PPPP",
+    "cost": "4",
     "set": "Table for Two",
     "rarity": "Common",
     "vibe": "2",
@@ -17128,7 +17128,7 @@
       "front": {
         "name": "Mazewalker Mega Penguin",
         "type": "Character",
-        "cost": "PPPPPPPPP",
+        "cost": "9",
         "image": {
           "imageURL": "https://www.vibesdecks.com/cards/TfT/MazewalkerMegaPenguin.webp"
         }
@@ -17136,7 +17136,7 @@
     },
     "name": "Mazewalker Mega Penguin",
     "type": "Character",
-    "cost": "PPPPPPPPP",
+    "cost": "9",
     "set": "Table for Two",
     "rarity": "Epic",
     "vibe": "9",
